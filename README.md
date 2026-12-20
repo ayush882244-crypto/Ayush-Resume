@@ -1,15 +1,16 @@
 # Ayush Raj — Resume (2026)
 
+**Live Resume PDF:** https://ayush882244-crypto.github.io/portfolio-v2/resume/Ayush_Raj_Resume.pdf  
+**Printable Web Resume:** https://ayush882244-crypto.github.io/portfolio-v2/resume/  
+**Portfolio V2:** https://ayush882244-crypto.github.io/portfolio-v2/
+
 1-page A4 Swiss editorial resume built from verified portfolio projects, live demos, hackathon credentials, and open-source pull requests.
 
 ## Files
 - **`Ayush_Raj_Resume.pdf`** — Ready-to-send 1-page A4 vector PDF with clickable links.
 - **`index.html`** — Printable HTML/CSS source (`Print / Save PDF` ready).
 
-## Live Links
-- **Live PDF:** https://ayush882244-crypto.github.io/portfolio-v2/resume/Ayush_Raj_Resume.pdf
-- **Live Printable Page:** https://ayush882244-crypto.github.io/portfolio-v2/resume/
-- **Portfolio V2:** https://ayush882244-crypto.github.io/portfolio-v2/
+## Links
 - **GitHub:** https://github.com/ayush882244-crypto
 - **LinkedIn:** https://www.linkedin.com/in/ayush-raj-b7b3522b4/
 
